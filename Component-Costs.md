@@ -1,0 +1,1 @@
+This page lists the costs of each part and the total cost of designing the remote control
